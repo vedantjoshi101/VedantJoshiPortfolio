@@ -1,0 +1,49 @@
+/* Keep the project cards compact while leaving their diagrams and details usable. */
+.work-visual {
+  height: 110px;
+  padding: 12px 14px 10px;
+}
+
+.visual-topline { top: 9px; left: 12px; right: 12px; font-size: 7px; }
+.visual-caption { bottom: 8px; left: 12px; right: 12px; font-size: 6px; }
+
+.flow-map { top: 29px; bottom: 24px; left: 14px; right: 14px; gap: 7px; }
+.flow-node { min-height: 48px; gap: 3px; }
+.flow-node b { font-size: 9px; }
+.flow-node small { font-size: 6px; }
+.flow-icon { font-size: 7px; }
+
+.device-row { top: 28px; bottom: 34px; left: 14px; right: 14px; gap: 8px; }
+.device-node { width: 58px; height: 46px; font-size: 7px; }
+.device-glyph { font-size: 17px; }
+.device-link { font-size: 14px; }
+.intune-hub { min-width: 118px; padding: 8px 10px; font-size: 9px; }
+.intune-hub small { margin-top: 4px; font-size: 6px; }
+.service-row { bottom: 7px; left: 8px; right: 8px; gap: 3px; }
+.service-row span { padding: 3px 4px; font-size: 5px; }
+
+.work-content { padding: 12px 16px 10px; }
+.work-content h3 { margin: 7px 0 0; font-size: 18px; line-height: 1.16; }
+/* Full descriptions remain available inside the expandable Project details panel. */
+.work-content > p { display: none; }
+.work-tags { gap: 4px; margin-top: 8px; }
+.work-tags span { padding: 4px 6px; font-size: 6px; }
+.work-details { margin-top: 8px; }
+.work-details summary { padding: 8px 0 1px; }
+
+@media (max-width: 800px) {
+  .work-visual { height: 110px; }
+}
+
+@media (max-width: 480px) {
+  .work-content { padding: 11px 12px 9px; }
+  .work-content h3 { font-size: 17px; }
+  .work-visual { height: 105px; padding-left: 10px; padding-right: 10px; }
+  .flow-map { top: 28px; bottom: 23px; left: 10px; right: 10px; gap: 4px; }
+  .flow-node { min-height: 42px; }
+  .device-row { top: 27px; bottom: 30px; left: 8px; right: 8px; gap: 5px; }
+  .device-node { width: 48px; height: 42px; }
+  .intune-hub { min-width: 100px; padding: 7px 6px; font-size: 8px; }
+  .service-row { bottom: 6px; gap: 2px; }
+  .service-row span { padding: 3px 3px; font-size: 4px; }
+}

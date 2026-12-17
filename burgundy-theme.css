@@ -1,0 +1,88 @@
+:root{--bg:#790b13;--surface:#fff0dc;--surface2:#f5dec5;--text:#fff0dc;--muted:#eed5bc;--line:rgba(255,240,220,.2);--blue:#fff0dc;--cyan:#e9c9ab}
+html,body{background:#790b13;color:#fff0dc}
+body{background-image:radial-gradient(ellipse at 82% 10%,rgba(255,240,220,.055),transparent 32%)}
+.site-noise{opacity:.018}
+.topbar{background:rgba(92,7,15,.88);border-color:rgba(255,240,220,.25);box-shadow:0 9px 34px rgba(48,0,5,.28)}
+.nav a,.nav-contact,.wordmark,.footer a{color:#fff0dc}
+.nav a:hover,.nav a.active{color:#fff0dc;text-shadow:0 0 14px rgba(255,240,220,.52)}
+.nav a:after{background:linear-gradient(90deg,#fff0dc,#e8c4a4);box-shadow:0 0 10px rgba(255,240,220,.5)}
+.nav-contact{background:rgba(255,240,220,.08);border-color:rgba(255,240,220,.38)}
+.nav-contact:hover{background:rgba(255,240,220,.16);box-shadow:0 0 18px rgba(255,240,220,.14)}
+.hero{background:radial-gradient(ellipse at 76% 48%,rgba(255,240,220,.09),transparent 42%),#790b13}
+.hero:after{background:linear-gradient(90deg,#790b13 0%,rgba(121,11,19,.91) 34%,rgba(121,11,19,.18) 74%,rgba(121,11,19,.38) 100%)}
+.hero-grid{background-image:linear-gradient(rgba(255,240,220,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(255,240,220,.12) 1px,transparent 1px)}
+.art-glow{background:radial-gradient(ellipse at 54% 46%,rgba(255,240,220,.2),rgba(255,240,220,.07) 35%,transparent 68%)}
+.cloud-core{background:radial-gradient(circle at 48% 43%,#fff0dc 0,rgba(255,240,220,.78) 2%,rgba(220,177,140,.42) 5%,rgba(121,11,19,.2) 19%,rgba(121,11,19,.1) 39%,transparent 66%);filter:drop-shadow(0 0 45px rgba(255,240,220,.2))}
+.cloud-core:before,.cloud-core:after,.core-ring{border-color:rgba(255,240,220,.3);box-shadow:0 0 40px rgba(255,240,220,.1),inset 0 0 25px rgba(255,240,220,.07)}
+.core-light{background:#fff0dc;box-shadow:0 0 14px 5px rgba(255,240,220,.68),0 0 60px 22px rgba(255,240,220,.22)}
+.orbit{border-color:rgba(255,240,220,.16)}
+.node{background:#fff0dc;box-shadow:0 0 12px 3px rgba(255,240,220,.5)}
+.scroll-line{background:#e8c7a9}
+.eyebrow,.hero-meta,.hero-index,.section-kicker,.section-aside,.scroll-cue,.art-label,.portrait-note{color:#f0d8c1}
+.hero-intro,.about-body,.principle p,.expertise-intro>p,.projects-heading>p,.journey-copy,.journey-step p,.contact-content p{color:#ecd4ba}
+.built,.display-heading span:not(.period){color:#e8c9aa}
+.period,.built em,.nav-contact span,.note-arrow,.crosshair,.skill-arrow,.text-link span{color:#fff0dc}
+.button-primary{background:#fff0dc;color:#790b13}
+.button-primary:hover{background:#fff8ed}
+.button-quiet{border-color:rgba(255,240,220,.38);color:#fff0dc}
+.button-quiet span,.live-dot{color:#790b13}
+.section,.expertise-section,.projects-section,.journey-section,.certifications-section,.contact-section{background-color:#790b13;border-color:rgba(255,240,220,.18)}
+.section-head,.principles,.principle,.skill-list,.skill-row,.resume-details{border-color:rgba(255,240,220,.2)}
+.principle>span,.skill-num,.step-label,.section-aside,.project-type,.project-status,.project-footnote,.footer{color:#e4c8ae}
+.principle h3,.skill-row h3,.journey-step h3,.resume-details h3{color:#fff0dc}
+.skill-row:hover{background:rgba(255,240,220,.055)}
+.skill-tags span,.work-tags span{border-color:rgba(255,240,220,.3);color:#fff0dc;background:rgba(255,240,220,.04)}
+.projects-pending{background:rgba(255,240,220,.06);border-color:rgba(255,240,220,.25)}
+.projects-pending h3{color:#fff0dc}
+.pending-mark{color:#fff0dc;border-color:rgba(255,240,220,.4)}
+.work-card{background:#fff0dc;border-color:rgba(255,240,220,.55);box-shadow:0 18px 38px rgba(48,0,5,.2)}
+.work-card:hover{border-color:#fff8ed;box-shadow:0 22px 46px rgba(48,0,5,.29)}
+.work-content h3{color:#790b13}
+.work-content>p,.details-copy{color:#684047}
+.work-meta,.work-tags span{color:#6d343b}
+.work-tags span{background:rgba(121,11,19,.04);border-color:rgba(121,11,19,.2)}
+.work-details{border-color:rgba(121,11,19,.18)}
+.work-details summary{color:#790b13}
+.work-visual{background-color:#ead4bb;border-color:rgba(121,11,19,.15)}
+.work-visual:before{opacity:.24;background-image:linear-gradient(rgba(121,11,19,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(121,11,19,.14) 1px,transparent 1px)}
+.honeypot-visual{background:radial-gradient(ellipse at 51% 60%,rgba(121,11,19,.11),transparent 55%),#f7e8d5}
+.intune-visual{background:radial-gradient(ellipse at 52% 55%,rgba(121,11,19,.09),transparent 55%),#f7e8d5}
+.visual-topline,.visual-caption{color:#7e4248}
+.flow-node{border-color:rgba(121,11,19,.23);background:rgba(255,248,237,.88)}
+.flow-focus{border-color:rgba(121,11,19,.5);background:rgba(121,11,19,.09);box-shadow:0 0 26px rgba(121,11,19,.1)}
+.flow-icon,.flow-node b{color:#790b13}.flow-node small{color:#76535a}
+.flow-connector{background:linear-gradient(90deg,rgba(121,11,19,.3),#790b13)}
+.flow-connector:after{border-left-color:#790b13}
+.device-node{border-color:rgba(121,11,19,.24);background:rgba(255,248,237,.86);color:#790b13}
+.device-glyph,.device-link{color:#790b13}
+.intune-hub{border-color:rgba(121,11,19,.45);background:rgba(121,11,19,.08);box-shadow:0 0 26px rgba(121,11,19,.1);color:#790b13}
+.intune-hub small{color:#76535a}
+.service-row span{border-color:rgba(121,11,19,.22);background:rgba(255,248,237,.9);color:#790b13}
+.cert-tabs .cert-tab{border-color:rgba(255,240,220,.36);background:rgba(255,240,220,.05);color:#fff0dc}
+.cert-tabs .cert-tab.active{background:#fff0dc;border-color:#fff0dc;color:#790b13;box-shadow:0 5px 20px rgba(45,0,5,.25)}
+.cert-controls button{border-color:rgba(255,240,220,.38);background:rgba(255,240,220,.06);color:#fff0dc}
+.cert-controls button:hover{background:rgba(255,240,220,.16)}
+.certification-viewport{background:radial-gradient(ellipse at 50% 70%,rgba(255,240,220,.09),transparent 62%),#5a0710}
+.certification-card,.certification-card:hover{color:#790b13;background:linear-gradient(115deg,#fff0dc,#f5dec5 65%,#fff4e5);border-color:rgba(255,240,220,.75);box-shadow:0 24px 55px rgba(44,0,5,.3),inset 0 1px 0 rgba(255,255,255,.65)}
+.certification-card.certification-feature.is-active{background:linear-gradient(110deg,#fff0dc 0%,#f5dec5 64%,#fff4e5 100%)}
+.certification-card:nth-child(2){background:linear-gradient(115deg,#f7e5d0,#ead2ba 67%,#fff0dc);border-color:rgba(255,240,220,.72)}
+.certification-card:nth-child(3){background:linear-gradient(115deg,#fff0dc,#ecd7bf 67%,#f7e8d5);border-color:rgba(255,240,220,.72)}
+.certification-card:nth-child(4){background:linear-gradient(115deg,#f9e9d6,#ead2ba 67%,#fff0dc);border-color:rgba(255,240,220,.72)}
+.certification-card h3,.certification-card h3 small{color:#790b13}
+.certification-card .cert-label,.cert-card-foot{color:#7c4147}
+.certification-card .cert-arrow{color:#790b13}
+.certification-card .cert-icon{border-color:rgba(121,11,19,.36);background:rgba(121,11,19,.06);color:#790b13;box-shadow:0 0 20px rgba(121,11,19,.08)}
+.cert-orbit{border-color:rgba(121,11,19,.2);box-shadow:0 0 40px rgba(121,11,19,.08),inset 0 0 32px rgba(121,11,19,.07)}
+.cert-orbit:before{border-color:rgba(121,11,19,.28)}
+.cert-orbit:after{border-color:rgba(121,11,19,.38);background:radial-gradient(circle,rgba(121,11,19,.25),rgba(121,11,19,.03) 70%);box-shadow:0 0 32px rgba(121,11,19,.18)}
+.cert-side-prev:hover{background:linear-gradient(90deg,rgba(255,240,220,.12),transparent)}
+.cert-side-next:hover{background:linear-gradient(270deg,rgba(255,240,220,.12),transparent)}
+.contact-orb{border-color:rgba(255,240,220,.35);background:#fff0dc;box-shadow:0 22px 70px rgba(44,0,5,.35)}
+.contact-social,.text-link{color:#fff0dc;border-color:rgba(255,240,220,.45)}
+.contact-side{color:#fff0dc}
+.contact-side span{color:#ecd4ba}
+.footer{border-color:rgba(255,240,220,.2)}
+.footer>a:last-of-type{color:#fff0dc}
+.live-dot{background:#fff0dc;box-shadow:0 0 10px rgba(255,240,220,.55)}
+.certification-card:focus-visible,.cert-tab:focus-visible,.cert-controls button:focus-visible,.cert-side-hit:focus-visible{outline-color:#fff0dc}
+.site-noise{mix-blend-mode:soft-light}

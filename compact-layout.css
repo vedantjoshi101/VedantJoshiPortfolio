@@ -1,0 +1,34 @@
+/* Tighter rhythm keeps the portfolio focused and reduces unnecessary scrolling. */
+.section{padding-top:76px;padding-bottom:76px}
+.section-head{padding-bottom:16px}
+.about-layout{padding:48px 0 54px}
+.principle h3{margin-top:15px}
+.expertise-intro,.projects-heading{padding-top:44px;padding-bottom:34px}
+.skill-row{min-height:88px}
+.projects-pending{min-height:145px}
+.journey-layout{padding:46px 0}
+.resume-details{margin-top:40px}
+.certifications-heading{padding-top:42px;padding-bottom:28px}
+.certification-card{min-height:160px}
+.contact-section{min-height:465px;padding-top:68px;padding-bottom:68px}
+.contact-content h2{margin-top:26px;margin-bottom:16px}
+.contact-orb{width:390px;height:475px;right:9%;top:50%;transform:translateY(-50%);border:1px solid rgba(120,179,216,.22);border-radius:48% 48% 5px 5px;overflow:hidden;background:#bbc1c7;box-shadow:0 22px 70px rgba(0,0,0,.32)}
+.contact-orb:before,.contact-orb:after{display:none}
+.contact-portrait{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:inherit}
+.contact-side{z-index:2}
+.footer{height:76px}
+@media(max-width:900px){.contact-orb{width:330px;height:415px;right:2%}.contact-section{min-height:445px}}
+@media(max-width:640px){
+  .section{padding:50px 25px}
+  .about-layout{padding:36px 0 40px}
+  .expertise-intro,.projects-heading{padding:34px 0 26px}
+  .skill-row{min-height:108px}
+  .journey-layout{padding:35px 0 38px}
+  .resume-details{margin-top:32px}
+  .certifications-heading{padding:34px 0 23px}
+  .certification-card{min-height:145px}
+  .contact-section{min-height:0;padding:58px 25px 48px}
+  .contact-orb,.contact-side{display:none}
+  .contact-content h2{margin-top:24px}
+  .footer{min-height:76px;padding-top:15px;padding-bottom:15px}
+}

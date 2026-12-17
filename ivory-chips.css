@@ -1,0 +1,10 @@
+/* Cream fill with burgundy text for compact labels and controls. */
+.skill-tags span,.work-tags span,.cert-tab,.cert-controls button,.button-quiet,.nav-contact,.cert-icon,.portrait-note{background:#fff0dc!important;color:#790b13!important;border-color:rgba(121,11,19,.3)!important}
+.skill-tags span,.work-tags span,.cert-tab,.cert-controls button,.button-quiet,.nav-contact{box-shadow:inset 0 1px 0 rgba(255,255,255,.78),0 3px 9px rgba(54,0,6,.12)}
+.skill-tags span:hover,.work-tags span:hover,.cert-tab:hover,.cert-controls button:hover,.button-quiet:hover,.nav-contact:hover{background:#fff8ed!important;color:#62070e!important;border-color:#fff8ed!important}
+.cert-tab.active{background:#fff0dc!important;color:#790b13!important;border-color:#fff8ed!important;box-shadow:0 4px 18px rgba(255,240,220,.2),inset 0 1px 0 #fff!important}
+.cert-icon{box-shadow:0 5px 16px rgba(67,0,7,.13)!important}
+.nav-contact span{color:#790b13!important}
+.portrait-note{border-left-color:#790b13!important;box-shadow:0 8px 22px rgba(50,0,5,.18)}
+.portrait-note .note-mark,.portrait-note .note-arrow{color:#790b13!important}
+.cert-controls button:focus-visible,.cert-tab:focus-visible{outline-color:#790b13!important}

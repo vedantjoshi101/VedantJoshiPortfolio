@@ -1,0 +1,46 @@
+.certification-viewport{position:relative;height:310px;min-height:310px;overflow:hidden;perspective:1200px;background:radial-gradient(ellipse at 50% 70%,rgba(64,143,191,.18),transparent 62%),#0a1018;border:0;box-shadow:none;cursor:grab;touch-action:pan-y;user-select:none}
+.certification-viewport.is-dragging{cursor:grabbing}
+.certification-track{position:absolute;inset:0;display:block;transform-style:preserve-3d}
+.certification-card,.certification-card:hover{position:absolute;left:50%;top:50%;display:block;flex:none;width:min(72%,760px);min-height:230px;margin:0;padding:29px 34px;overflow:hidden;border:1px solid rgba(135,198,235,.36);border-radius:5px;background:linear-gradient(115deg,rgba(20,39,56,.98),rgba(11,21,31,.98) 65%,rgba(21,44,61,.98));box-shadow:0 24px 55px rgba(0,0,0,.36),inset 0 1px 0 rgba(226,244,255,.12);backface-visibility:hidden;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .45s,border-color .25s,box-shadow .25s}
+.certification-card:hover{border-color:rgba(128,211,255,.7);box-shadow:0 30px 70px rgba(0,0,0,.42),0 0 32px rgba(73,168,221,.12),inset 0 1px 0 rgba(226,244,255,.16)}
+.certification-card.is-active{z-index:10}
+.certification-card:not(.is-active) .cert-icon,.certification-card:not(.is-active) .cert-label,.certification-card:not(.is-active) h3,.certification-card:not(.is-active) .cert-arrow,.certification-card:not(.is-active) .cert-card-foot{visibility:hidden;opacity:0}
+.certification-card:not(.is-active){cursor:pointer}
+.certification-card:not(.is-active):hover{filter:brightness(1.25)}
+.certification-card.certification-feature.is-active{background:linear-gradient(110deg,#17334a 0%,#102131 64%,#122a3b 100%)}
+.certification-card .cert-icon{position:relative;z-index:1;width:44px;height:44px;margin:0 0 16px;border-color:rgba(145,215,250,.65);background:rgba(115,187,226,.08);box-shadow:0 0 22px rgba(91,183,231,.12);font-size:13px}
+.certification-card .cert-label,.certification-card h3{position:relative;z-index:1}
+.certification-card .cert-arrow{position:absolute;right:27px;bottom:23px;z-index:1;color:#95d9f7}
+.certification-card .cert-card-foot{position:absolute;right:26px;top:31px;z-index:1}
+.certification-card h3{font-size:clamp(18px,2.25vw,27px);line-height:1.35;max-width:75%;margin:9px 0 0;color:#eff7fc}
+.certification-card h3 small{display:inline-block;margin-top:5px;color:#9bc9e3}
+.certification-card .cert-arrow{right:27px;bottom:23px;color:#95d9f7}
+.cert-card-foot{position:absolute;right:26px;top:31px;color:#69869b;font:8px var(--mono);letter-spacing:.12em}
+.cert-orbit{position:absolute;right:9%;top:50%;width:185px;height:185px;border:1px solid rgba(112,188,229,.18);border-radius:50%;transform:translateY(-50%) rotateX(62deg) rotateZ(-25deg);box-shadow:0 0 45px rgba(60,153,205,.1),inset 0 0 34px rgba(60,153,205,.08)}
+.cert-orbit:before,.cert-orbit:after{content:"";position:absolute;inset:18%;border:1px solid rgba(135,209,243,.3);border-radius:50%;box-shadow:0 0 22px rgba(87,178,226,.12)}
+.cert-orbit:after{inset:37%;border-color:rgba(177,230,252,.55);background:radial-gradient(circle,rgba(136,213,247,.5),rgba(39,110,151,.08) 70%);box-shadow:0 0 35px rgba(84,183,234,.4)}
+.certification-card:nth-child(2){background:linear-gradient(115deg,#20263b,#111a2a 67%,#26304b);border-color:rgba(158,158,235,.4)}
+.certification-card:nth-child(3){background:linear-gradient(115deg,#1e3638,#112322 67%,#214444);border-color:rgba(127,213,197,.4)}
+.certification-card:nth-child(4){background:linear-gradient(115deg,#35283f,#20192c 67%,#493358);border-color:rgba(204,154,231,.4)}
+.certification-card:nth-child(2) .cert-orbit{border-color:rgba(159,154,235,.25)}
+.certification-card:nth-child(3) .cert-orbit{border-color:rgba(127,213,197,.26)}
+.certification-card:nth-child(4) .cert-orbit{border-color:rgba(204,154,231,.28)}
+.certification-card:focus-visible,.cert-tab:focus-visible,.cert-controls button:focus-visible{outline:2px solid #9addff;outline-offset:3px}
+.built em{display:inline-block;min-width:6.8em;font-variant-numeric:tabular-nums}
+.topbar{width:min(900px,calc(100% - 48px))}
+/* Keep hash navigation below the fixed glass nav without applying the offset twice. */
+html{scroll-padding-top:10px}
+main section[id]{scroll-margin-top:0}
+@media(max-width:640px){
+  html{scroll-padding-top:24px}
+  main section[id]{scroll-margin-top:0}
+  .certification-viewport{height:260px;min-height:260px}
+  .certification-card,.certification-card:hover{width:84%;min-height:200px;padding:21px 20px}
+  .certification-card h3{max-width:92%;font-size:18px}
+  .certification-card .cert-icon{width:36px;height:36px;margin-bottom:13px}
+  .certification-card .cert-label{font-size:7px}
+  .cert-card-foot{display:none}
+  .cert-orbit{right:-3%;width:120px;height:120px;opacity:.72}
+  .certification-card .cert-arrow{right:17px;bottom:16px;font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){.certification-card,.certification-track,.cert-tab,.nav a{transition:none!important}}

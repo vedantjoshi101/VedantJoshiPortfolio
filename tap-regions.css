@@ -1,0 +1,7 @@
+.cert-side-hit{position:absolute;z-index:30;top:0;bottom:0;width:15%;padding:0;border:0;background:transparent;cursor:pointer;transition:background .2s}
+.cert-side-prev{left:0}
+.cert-side-next{right:0}
+.cert-side-prev:hover{background:linear-gradient(90deg,rgba(100,190,235,.08),transparent)}
+.cert-side-next:hover{background:linear-gradient(270deg,rgba(100,190,235,.08),transparent)}
+.cert-side-hit:focus-visible{outline:2px solid #9addff;outline-offset:-4px}
+@media(max-width:640px){.cert-side-hit{width:9%}}

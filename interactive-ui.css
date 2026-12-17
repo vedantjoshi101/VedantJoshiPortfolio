@@ -1,0 +1,38 @@
+.topbar{width:min(980px,calc(100% - 48px));height:60px;top:12px;padding:0 16px;box-shadow:0 8px 32px rgba(0,0,0,.24)}
+.nav{gap:20px}
+.nav a{position:relative;padding:9px 1px;color:#a7b3c2;transition:color .2s,transform .2s,text-shadow .2s}
+.nav a:after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:linear-gradient(90deg,#63baff,#92e3f0);box-shadow:0 0 10px rgba(99,186,255,.7);transition:right .25s}
+.nav a:hover,.nav a.active{color:#a9e2ff;text-shadow:0 0 12px rgba(101,186,255,.45);transform:translateY(-1px)}
+.nav a:hover:after,.nav a.active:after{right:0}
+.nav-contact{padding:9px 12px;border:1px solid rgba(101,186,255,.3);background:rgba(69,150,210,.08);transition:background .2s,box-shadow .2s}
+.nav-contact:hover{background:rgba(69,150,210,.19);box-shadow:0 0 18px rgba(78,171,232,.18)}
+.certification-grid{display:block;perspective:1000px}
+.cert-slider-top{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 16px}
+.cert-tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.cert-tabs::-webkit-scrollbar{display:none}
+.cert-tab{flex:0 0 auto;padding:10px 14px;border:1px solid rgba(205,222,241,.13);background:rgba(16,24,35,.7);color:#96a5b5;font:9px var(--mono);letter-spacing:.04em;cursor:pointer;transition:color .2s,border-color .2s,background .2s,transform .2s,box-shadow .2s}
+.cert-tab:hover{color:#d7f1ff;transform:translateY(-2px)}
+.cert-tab.active{color:#07121d;background:linear-gradient(120deg,#9addff,#7ed0ee);border-color:#a9e7ff;box-shadow:0 5px 20px rgba(79,175,226,.18);transform:translateY(-2px)}
+.cert-controls{display:flex;gap:7px;flex:0 0 auto}
+.cert-controls button{width:36px;height:36px;border:1px solid rgba(205,222,241,.19);background:rgba(16,24,35,.85);color:#bde9ff;font-size:17px;cursor:pointer;transition:background .2s,transform .2s}
+.cert-controls button:hover{background:rgba(65,146,198,.24);transform:translateY(-2px)}
+.certification-viewport{overflow:hidden;border:1px solid rgba(205,222,241,.13);background:radial-gradient(ellipse at 75% 40%,rgba(49,115,157,.2),transparent 48%),#0c121b;box-shadow:0 20px 45px rgba(0,0,0,.18)}
+.certification-track{display:flex;transition:transform .62s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.certification-card{flex:0 0 100%;width:100%;min-height:225px;padding:28px 32px;border:0;background:transparent;opacity:.46;transform:rotateY(5deg) scale(.97);transition:opacity .4s,transform .55s cubic-bezier(.2,.8,.2,1)}
+.certification-card.is-active{opacity:1;transform:rotateY(0) scale(1)}
+.certification-feature,.certification-feature.is-active{background:linear-gradient(110deg,rgba(45,104,142,.22),transparent 70%)}
+.certification-card h3{font-size:clamp(20px,3vw,30px);max-width:580px}
+.cert-arrow{font:9px var(--mono);letter-spacing:.1em}
+@media(max-width:900px){.topbar{width:calc(100% - 32px)}.nav{gap:14px}.nav a{font-size:8px}}
+@media(max-width:640px){
+  .topbar{height:56px;top:8px;width:calc(100% - 20px);padding:0 12px}
+  .nav{gap:0}
+  .nav a{font-size:9px}
+  .nav-contact{font-size:8px;padding:8px}
+  .cert-slider-top{align-items:flex-start;flex-direction:column;gap:12px}
+  .cert-tabs{width:100%;padding:2px 2px 8px}
+  .cert-tab{padding:9px 11px;font-size:8px}
+  .cert-controls{align-self:flex-end;margin-top:0}
+  .cert-controls button{width:32px;height:32px}
+  .certification-card{min-height:190px;padding:22px}
+}
